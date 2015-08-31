@@ -1,3 +1,5 @@
+## Tehtävien palautuksen deadline ma 7.9 klo 23:59 
+
 ## Miten viikon 1 tehtävät palautetaan?
 
 GitHubin, Jenkinsin ja lopussa olevan "palautuslomakkeen" avulla! Eli teet kaiken mitä alla sanotaan, se riittää, kenellekään ei tarvitse näyttää mitään.
