@@ -598,3 +598,10 @@ Huom. jos tehtävä tuntuu liian haastavalta, kysy vinkkiä kurssin IRC-kanavalt
 * pushaa muutokset githubiin
 * tee forkkaamastasi repositiosta "pull request"
   * anna tehtävistä palautetta avautuvaan lomakkeeseen
+
+## tehtävien kirjaaminen palautetuksi
+
+**Jos olet tehnyt Jenkins-tehtävät, muista että github-repositoriosi readme.MD-tiedostossa tulee olla linkki projektisi Jenkins-sivulle!**
+
+* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats-s2015.herokuapp.com/) 
+  * huom: tehtävien palautuksen deadline 
