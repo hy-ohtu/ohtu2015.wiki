@@ -1,4 +1,4 @@
-### Tehtävien palautuksen deadline 
+### Tehtävien palautuksen deadline ma 7.9 klo 23:59
 
 ## Miten viikon 1 tehtävät palautetaan?
 
