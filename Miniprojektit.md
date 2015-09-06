@@ -18,7 +18,7 @@
 * Ryhmän saa myös muodostaa etukäteen ennen maanantain luentoa. Ryhmän koko on 4-5 henkilöä.
 
 ###Huomioi ryhmää muodostaessa
-Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esimerkiksi Ruby On Rails, vaikka ryhmän jäsenistä vain 2/4 on aiemmin käyttänyt sitä. Uuden oppiminen on aina hyvästä, mutta miniprojektit kestävät niin vähän aikaa, että ryhmissä syntyy helposti epätasapainoinen tilanne työmäärän kannalta tällaisessa tilanteessa. 
+Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esimerkiksi Ruby On Rails, vaikka ryhmän jäsenistä vain 2/4 on aiemmin käyttänyt sitä. Uuden oppiminen on aina hyvästä, mutta miniprojektit kestävät niin vähän aikaa, että ryhmissä syntyy helposti epätasapainoinen tilanne työmäärän kannalta tällaisessa tilanteessa. Voitte kuitenkin valita pienemmässä roolissa olevaksi tekniikaksi, esim. käyttöliittymäkirjastoksi, sellaisenkin kirjaston jota kukaan ei ole käyttänyt. 
 
 ##Ensimmäinen asiakastapaaminen
 
