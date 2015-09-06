@@ -13,7 +13,7 @@
 
 ##Ryhmän muodostaminen
 
-* miniprojektien aloitustapaamisten ajat tulee tähän pian 
+* Miniprojektien aloitustapaamiset viikolla 39, ajat (2 aikaa) ilmaantuvat pian  
 * Ne joilla ei ole ryhmää voivat tulla myös johonkin miniprojektin aloitustilaisuuteen. Jos mikään aloitustapaamisen aika ei käy, ota *välittömästi* yhteyttä kurssin vastuuhenkilöön.
 * Ryhmän saa myös muodostaa etukäteen ennen maanantain luentoa. Ryhmän koko on 4-5 henkilöä.
 
