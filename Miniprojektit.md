@@ -17,12 +17,12 @@
 * Ne joilla ei ole ryhmää voivat tulla <b> ensimmäiseen </b> miniprojektin aloitustilaisuuteen jonka aluksi ryhmäydytään. Jos se ei sovi, ota yhteyttä assistentti Pihla Toivaseen (pihla.toivanen@helsinki.fi) 
 * Ryhmän saa muodostaa myös etukäteen
 
+###Huomioi ryhmää muodostaessa
+Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esimerkiksi Ruby On Rails, vaikka ryhmän jäsenistä vain 2/4 on aiemmin käyttänyt sitä. Uuden oppiminen on aina hyvästä, mutta miniprojektit kestävät niin vähän aikaa, että ryhmissä syntyy helposti epätasapainoinen tilanne työmäärän kannalta tällaisessa tilanteessa. Voitte kuitenkin valita pienemmässä roolissa olevaksi tekniikaksi, esim. käyttöliittymäkirjastoksi, sellaisenkin kirjaston jota kukaan ei ole käyttänyt. 
+
 ##Aloitustilaisuudet
 * Viikolla 39, ajat ilmaantuvat pian
 * Jos et pääse kumpaankaan, ota yhteyttä 
-
-###Huomioi ryhmää muodostaessa
-Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esimerkiksi Ruby On Rails, vaikka ryhmän jäsenistä vain 2/4 on aiemmin käyttänyt sitä. Uuden oppiminen on aina hyvästä, mutta miniprojektit kestävät niin vähän aikaa, että ryhmissä syntyy helposti epätasapainoinen tilanne työmäärän kannalta tällaisessa tilanteessa. Voitte kuitenkin valita pienemmässä roolissa olevaksi tekniikaksi, esim. käyttöliittymäkirjastoksi, sellaisenkin kirjaston jota kukaan ei ole käyttänyt. 
 
 ##Ensimmäinen asiakastapaaminen
 
