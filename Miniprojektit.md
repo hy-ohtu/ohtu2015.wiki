@@ -13,6 +13,7 @@
 
 ##Ryhmän muodostaminen
 
+* Noin 4-5 hengen ryhmät 
 * Ne joilla ei ole ryhmää voivat tulla <b> ensimmäiseen </b> miniprojektin aloitustilaisuuteen jonka aluksi ryhmäydytään. Jos se ei sovi, ota yhteyttä assistentti Pihla Toivaseen (pihla.toivanen@helsinki.fi) 
 * Ryhmän saa muodostaa myös etukäteen
 
