@@ -14,8 +14,8 @@
 ##Ryhmän muodostaminen
 
 * Miniprojektien aloitustapaamiset viikolla 39, ajat (2 aikaa) ilmaantuvat pian  
-* Ne joilla ei ole ryhmää voivat tulla myös johonkin miniprojektin aloitustilaisuuteen. Jos mikään aloitustapaamisen aika ei käy, ota *välittömästi* yhteyttä kurssin vastuuhenkilöön.
-* Ryhmän saa myös muodostaa etukäteen ennen maanantain luentoa. Ryhmän koko on 4-5 henkilöä.
+* Ne joilla ei ole ryhmää voivat tulla <b> ensimmäiseen </b> miniprojektin aloitustilaisuuteen. Jos se ei sovi, ota yhteyttä assistentti Pihla Toivaseen (pihla.toivanen@helsinki.fi) 
+* Ryhmän saa muodostaa myös etukäteen
 
 ###Huomioi ryhmää muodostaessa
 Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esimerkiksi Ruby On Rails, vaikka ryhmän jäsenistä vain 2/4 on aiemmin käyttänyt sitä. Uuden oppiminen on aina hyvästä, mutta miniprojektit kestävät niin vähän aikaa, että ryhmissä syntyy helposti epätasapainoinen tilanne työmäärän kannalta tällaisessa tilanteessa. Voitte kuitenkin valita pienemmässä roolissa olevaksi tekniikaksi, esim. käyttöliittymäkirjastoksi, sellaisenkin kirjaston jota kukaan ei ole käyttänyt. 
