@@ -21,9 +21,9 @@
 
 Ryhmän tulee varmistaa että ryhmä on
 
-# rekisteröitynyt sivulle: tähän sivu ilmestyy pian 
-# varannut ensimmäisen asiakastapaamisajan ("ajanvaraus":Miniprojekti-asiakastapaamiset)
-# luonut tyhjän GitHub-repositorion.
+* rekisteröitynyt sivulle: tähän sivu ilmestyy pian 
+* varannut ensimmäisen asiakastapaamisajan ("ajanvaraus":Miniprojekti-asiakastapaamiset)
+* luonut tyhjän GitHub-repositorion.
   - Suosittelemme organisaation luomista GitHubiin ("https://github.com/organizations/new":https://github.com/organizations/new)
 
 Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista. Asiakastapaamisessa tulee tuntea viikolla 2 käsitellyt termit User Story, Product backlog ja Sprint backlog. 
