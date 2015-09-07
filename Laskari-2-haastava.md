@@ -189,3 +189,17 @@ Lisää tiedosto forkatun ohtu2015 -reposi kansioon viikko2.
 [Tmc-server](https://github.com/testmycode/tmc-server) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se ohtu2015 -reposi viikko2-kansioon. 
 
 Huom. tehtävä on haastava. Jos tuntuu ettet pääse alkuun, kysy neuvoa IRC-kanavalta #ohtu2015
+
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats-s2015.herokuapp.com/) 
+  * huom: tehtävien palautuksen deadline on ma 14.9. klo 23.59
+
+palaute tehtävistä:
+
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko2
+* tee viime viikon tehtävän tapaan pull-request
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
+  * huom: jos teeh tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
