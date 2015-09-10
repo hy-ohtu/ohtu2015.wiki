@@ -8,7 +8,7 @@
 ** jos "hyväksiluet" miniprojektin työkokemuksella, kerro asiasta välittömästi emailitse
 * Projekti tehdään noin 4-5 hengen ryhmissä
 * Projektissa ohjelmoidaan jonkin verran, pääpaino ei kuitenkaan ole ohjelmoinnissa vaan "prosessin" (tästä lisää myöhemmin) noudattamisessa
-* **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 4 tuntia projektin eteen**
+* Jokainen ryhmän jäsen tekee joka viikko 4 tuntia töitä miniprojektin eteen, <b> ei yhtään enempää </b>
 * ryhmä tekee kussakin sprintissä sen minkä se sprinttiin varatussa ajassa pystyy tekemään, ei enempää eikä vähempää
 
 ##Ryhmän muodostaminen
