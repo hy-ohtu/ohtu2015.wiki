@@ -40,7 +40,7 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
 ## viikko 4
 
 * ryhmä muodostuu/muodostetaan
-* ...
+* Jos valitsette Swingin teknologiaksi, katsokaa http://joel-costigliola.github.io/assertj/ 
 
 
 ## Työn arvostelu
