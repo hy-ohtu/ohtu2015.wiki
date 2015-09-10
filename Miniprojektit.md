@@ -21,7 +21,7 @@
 Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esimerkiksi Ruby On Rails, vaikka ryhmän jäsenistä vain 2/4 on aiemmin käyttänyt sitä. Uuden oppiminen on aina hyvästä, mutta miniprojektit kestävät niin vähän aikaa, että ryhmissä syntyy helposti epätasapainoinen tilanne työmäärän kannalta tällaisessa tilanteessa. Voitte kuitenkin valita pienemmässä roolissa olevaksi tekniikaksi, esim. käyttöliittymäkirjastoksi, sellaisenkin kirjaston jota kukaan ei ole käyttänyt. 
 
 ##Aloitustilaisuudet
-* Viikolla 39, ajat ilmaantuvat pian
+* Viikolla 39. Ajat kurssin github-sivulla 
 * Jos et pääse kumpaankaan, ota yhteyttä 
 
 ##Ensimmäinen asiakastapaaminen
