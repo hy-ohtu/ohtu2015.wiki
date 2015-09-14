@@ -302,7 +302,7 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 * Kirjoita Hacker News Uutisille JUnit-testit niin että testikattavuus on mahdollisimman lähellä 100%. Muuta tarvittaessa koodia paremmin testattavaksi. 
 * Kirjoita yksikkötestit myös sen riippuvuuksille joiden repot löytyvät [täältä](https://github.com/hy-ohtu/). Forkkaa repot ja aseta travis käyttämään forkkejasi 
 * Wiremockita ja testaa että testit toimivat kun laitat nettiyhteyden pois päältä
-* Huom. älä yritä lisätä get-stubille "Accept" -headeria!
+* **Huom. älä yritä lisätä get-stubille "Accept"-headeria!**
 
 ## tehtävien kirjaaminen palautetuksi
 
