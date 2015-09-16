@@ -64,7 +64,7 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
 
 [Coveralls](https://coveralls.io/) on raportointityökalu joka on yhteensopiva Travisin kanssa. 
 
-Tämä tehtävä vaatii että sinulla on forkattu https://github.com/hy-ohtu/UutisLukija ja sille pystytetty Travis-CI, tee siis viikon 1 haastava tehtävä 10 jos ei ole. 
+Tämä tehtävä vaatii että sinulla on forkattu https://github.com/hy-ohtu/UutisLukija ja sille pystytetty Travis-CI, tee siis [viikon 1 haastava tehtävä 10](https://github.com/hy-ohtu/ohtu2015/wiki/Laskari-1-haastava#10-travis) jos ei ole. 
 
 Nyt konffaamme Uutislukijalle Coveralls -raporttityökalun. Kirjaudu sisään github-tunnuksillasi. Seuraa coverallsin ohjeita niin, että lopulta Uutislukijan sivusi näyttää [tältä](http://i.imgur.com/TuuPkiO.png?1) mutta hieman tyhjemmältä. Älä siis jätä sivua "There have been no builds for this repo." -tilaan. 
 
