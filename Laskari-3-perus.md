@@ -75,7 +75,7 @@ Konfiguroi Uutislukijan README näyttämään coverallsin README -badge, markdow
 Lue seuraava [https://github.com/mluukkai/ohtu2015/blob/master/web/easyb.md](https://github.com/mluukkai/ohtu2015/blob/master/web/easyb.md)
 
 tutustu linkin takana olevan ohjelman rakenteeseen ja aja siihen liittyvään testit.
-* käynnistä ohjelma <code>mvn exec ...</code> -komennolla (ks. [viikon 1 laskarit](Laskari-1#5-maven))
+* käynnistä ohjelma <code>mvn exec ...</code> -komennolla (ks. [viikon 1 laskarit](https://github.com/mluukkai/ohtu2015/wiki/Laskari-1))
 * ohjelman tuntemat komennot ovat __login__ ja __new__
 
 ## 4. Kirjautumisen testit
