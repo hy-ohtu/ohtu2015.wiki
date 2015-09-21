@@ -1,5 +1,9 @@
 ##Ajankohtaista
 
+* [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet)
+* [rekisteröityminen](https://ohtustats-s2015.herokuapp.com/miniprojects) 
+* [aihekuvaus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-speksi)
+
 ##Johdanto
 
 * Kurssin viikoilla 4-7 tehdään miniprojekti
@@ -41,7 +45,7 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
 
 * ryhmä muodostuu/muodostetaan
 * Jos valitsette Swingin teknologiaksi, katsokaa http://joel-costigliola.github.io/assertj/ 
-
+* sprintin [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#ensimm%C3%A4isen-sprintin-arvosteluperusteet)
 
 ## Työn arvostelu
 
@@ -50,3 +54,5 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
   * ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
 
 Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien "Tekniset ja prosessiin liittyvät vaatimukset"-kohdassa mainittujen asioiden noudattamista
+
+Tarkemmat [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet)
