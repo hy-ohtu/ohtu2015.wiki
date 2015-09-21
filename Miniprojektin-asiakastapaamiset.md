@@ -24,5 +24,7 @@ Ke|10:40 - 11:00 | B215	|
 Ke|11:00 - 11:20 | B215 |
 
 Pihlan ryhmät (tiedätte kyllä) 
+Päivä|Aika|Paikka|Ryhmä
+-----|:---|:--|:----
 To|13:00 - 13:20| B215 | 
 To|13:20 - 13:40| B215 | 
