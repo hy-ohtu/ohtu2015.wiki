@@ -9,7 +9,7 @@ Jos mikään allaolevista ajoista ei sovi koko ryhmällenne, ottakaa yhteyttä a
 
 Päivä|Aika|Paikka|Ryhmä
 -----|:---|:--|:----
-Ma|13:00 - 13:20 | B215 | ryhmäRämä
+Ma|13:00 - 13:20 | B215 | RyhmaRaemae
 Ma|13:20 - 13:40 | B215	|
 Ma|13:40 - 14:00 | B215	|
 Ma|16:00 - 16:20 | B215	|
