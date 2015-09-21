@@ -4,8 +4,8 @@
 
 * Kurssin viikoilla 4-7 tehdään miniprojekti
 * **kurssin läpipääsy edellyttää hyväksyttyä osallistumista miniprojektiin**
-** miniprojektiin osallistuminen ei ole välttämätöntä jos täytät työkokemuksen perusteella tapahtuvan Ohjelmistotuotantoprojektin hyväksiluvun edellyttävät kriteerit ks. kohta "Laaja suoritus" sivulta "sivulta":http://www.cs.helsinki.fi/opiskelu/tietotekniikka-alan-ty-kokemus-opintosuorituksena 
-** jos "hyväksiluet" miniprojektin työkokemuksella, kerro asiasta välittömästi emailitse
+  * miniprojektiin osallistuminen ei ole välttämätöntä jos täytät työkokemuksen perusteella tapahtuvan Ohjelmistotuotantoprojektin hyväksiluvun edellyttävät kriteerit ks. kohta "Laaja suoritus" sivulta "sivulta":http://www.cs.helsinki.fi/opiskelu/tietotekniikka-alan-ty-kokemus-opintosuorituksena 
+  * jos "hyväksiluet" miniprojektin työkokemuksella, kerro asiasta välittömästi emailitse
 * Projekti tehdään noin 4-5 hengen ryhmissä
 * Projektissa ohjelmoidaan jonkin verran, pääpaino ei kuitenkaan ole ohjelmoinnissa vaan "prosessin" (tästä lisää myöhemmin) noudattamisessa
 * Jokainen ryhmän jäsen tekee joka viikko 4 tuntia töitä miniprojektin eteen, <b> ei yhtään enempää </b>. Miniprojektissa on tarkoitus oppia työmäärän arviointia suhteessa käytettävissä olevaan aikaan. 
