@@ -20,3 +20,5 @@ Ke|10:00 - 10:20| B215 |
 Ke|10:20 - 10:40| B215 | 
 Ke|10:40 - 11:00| B215 | 
 Ke|11:00 - 11:20| B215 | 
+
+** LOPPUVIIKON AJAT ilmestyvät pian**
