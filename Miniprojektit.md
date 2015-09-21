@@ -1,5 +1,6 @@
 ##Ajankohtaista
 
+* aloitustilaisuudet ma 21.9 klo 18 C220, to 24.9 klo 9 C220
 * [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet)
 * [rekisteröityminen](https://ohtustats-s2015.herokuapp.com/miniprojects) 
 * [aihekuvaus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-speksi)
