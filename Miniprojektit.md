@@ -35,9 +35,9 @@ Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esim
 Ryhmän tulee varmistaa että ryhmä on
 
 * rekisteröitynyt sivulle: [https://ohtustats-s2015.herokuapp.com/miniprojects](https://ohtustats-s2015.herokuapp.com/miniprojects) 
-* varannut ensimmäisen asiakastapaamisajan ("ajanvaraus":Miniprojekti-asiakastapaamiset)
+* varannut ensimmäisen asiakastapaamisajan [täältä](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-asiakastapaamiset)
 * luonut tyhjän GitHub-repositorion.
-  - Suosittelemme organisaation luomista GitHubiin ("https://github.com/organizations/new":https://github.com/organizations/new)
+  - Suosittelemme organisaation luomista GitHubiin [https://github.com/organizations/new](https://github.com/organizations/new)
 
 Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista. Asiakastapaamisessa tulee tuntea viikolla 2 käsitellyt termit User Story, Product backlog ja Sprint backlog. 
 
