@@ -5,6 +5,8 @@
 - Loppudemo xxx kello yy - zz salissa TBA
 
 
+Jos mikään allaolevista ajoista ei sovi koko ryhmällenne, ottakaa yhteyttä assariin. 
+
 Päivä|Aika|Paikka|Ryhmä
 -----|:---|:--|:----
 Ma|13:00 - 13:20| B215 | ryhmän_nimi_tähän
