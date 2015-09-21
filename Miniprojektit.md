@@ -28,7 +28,7 @@ Ryhmässä ei saa syntyä tilannetta, että ryhmä valitsee teknologiakseen esim
 
 Ryhmän tulee varmistaa että ryhmä on
 
-* rekisteröitynyt sivulle: tähän sivu ilmestyy pian 
+* rekisteröitynyt sivulle: [https://ohtustats-s2015.herokuapp.com/miniprojects](https://ohtustats-s2015.herokuapp.com/miniprojects) 
 * varannut ensimmäisen asiakastapaamisajan ("ajanvaraus":Miniprojekti-asiakastapaamiset)
 * luonut tyhjän GitHub-repositorion.
   - Suosittelemme organisaation luomista GitHubiin ("https://github.com/organizations/new":https://github.com/organizations/new)
