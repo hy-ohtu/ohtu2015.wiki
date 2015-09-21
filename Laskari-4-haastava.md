@@ -49,3 +49,17 @@ Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä 
 Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Pelkkä automatisoitu yksikkötestaaminen ei riitä, ohjelmaa tulee testata myös selaimen tasolla. Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
 
 Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman repositorioon. 
+
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats-s2015.herokuapp.com/courses/1) 
+  * huom: tehtävien palautuksen deadline on ma 28.9. klo 23.59
+
+palaute tehtävistä:
+
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko4
+* tee viime viikon tehtävän tapaan pull-request
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
+  * huom: jos teet tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
