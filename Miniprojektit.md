@@ -4,6 +4,7 @@
 * [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet)
 * [rekisteröityminen](https://ohtustats-s2015.herokuapp.com/miniprojects) 
 * [aihekuvaus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-speksi)
+* [toisen ja kolmannen asiakastapaamisen ajanvaraus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-asiakastapaamiset)
 
 ##Johdanto
 
