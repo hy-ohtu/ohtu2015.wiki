@@ -46,7 +46,7 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
 ## Työn arvostelu
 
 * miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
-** sprintit 1 ja 2 max 3 pistettä ja sprintti 3 max 4 pistettä
-** ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
+  * sprintit 1 ja 2 max 3 pistettä ja sprintti 3 max 4 pistettä
+  * ensisijainen arvostelukriteeti on ohjelmaan toteutettujen featureiden laatu, tasainen eteneminen ja prosessin seuraaminen (ks. edellinen luku)
 
 Täysiin pisteisiin kunkin viikon sprintissä vaaditaan kaikkien "Tekniset ja prosessiin liittyvät vaatimukset"-kohdassa mainittujen asioiden noudattamista
