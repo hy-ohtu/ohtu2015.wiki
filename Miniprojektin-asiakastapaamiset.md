@@ -1,7 +1,7 @@
 # Toinen ja kolmas asiakastapaaminen
 
-- Toinen asiakastapaaminen 28.9. - 2.10. (TBA)
-- Kolmas asiakastapaaminen 5.10. - 9.10. (TBA)
+- Toinen asiakastapaaminen 28.9. - 2.10. (B215)
+- Kolmas asiakastapaaminen 5.10. - 9.10. (B215)
 - Loppudemo xxx kello yy - zz salissa TBA
 
 
