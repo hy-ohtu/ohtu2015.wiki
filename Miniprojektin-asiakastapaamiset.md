@@ -11,9 +11,9 @@ Päivä|Aika|Paikka|Ryhmä
 -----|:---|:--|:----
 Ma|13:00 - 13:20 | B215 | RyhmaRaemae
 Ma|16:40 - 17:00 | A217	| Riot-E!
------|:---|:--|:----
+|||
 Ke|09:00 - 09:20 | B215	|"Hauska" Ryhmä
 Ke|10:20 - 10:40 | B215	|Miniprojekti5000
------|:---|:--|:----
+|||
 To|13:00 - 13:20| A217 | OhtuSpringTeam
 To|13:20 - 13:40| A217 | bibtexbible
