@@ -50,6 +50,8 @@ Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään 
 
 Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman repositorioon. 
 
+Jos et tehnyt viikon 1 viimeistä tehtävää, voit ottaa Travis-konfiguraatioon mallia [tästä](https://github.com/UMTti/UutisLukija).
+
 ## tehtävien kirjaaminen palautetuksi
 
 tehtävien kirjaus:
