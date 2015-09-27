@@ -37,22 +37,24 @@ Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja 
 * xxx on palannut!
 * HUOM: koko id:tä ei komennossa tarvitse antaa, riittää antaa alusta niin monta merkkiä, että niiden perusteella id voidaan päätellä yksikäsitteisesti repositoriosi historiassa
 
-##3-10 (8 pistettä) Webissä toimiva uutislukija ja [Continuous deployment pipeline](http://martinfowler.com/bliki/DeploymentPipeline.html)
+##3-10 (8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
 
 Tehtävänä on toteuttaa [Spark-sovelluskehysen](http://sparkjava.com/) avulla [uutislukijasta](https://github.com/hy-ohtu/UutisLukija) webissä toimiva versio. Ohjelma voi näyttää esimerkiksi seuraavalta https://spark-testi.herokuapp.com/
 
 Ei haittaa vaikka et olisi tehnyt elämäsi aikana vielä yhtään web-sovellusta, Spark on hyvin yksinkertainen ja itse ohjelma ei vaadi kovin montaa riviä koodia.
 
-Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä tulee toteuttaa _continuous deployment pipeline_, jonka avulla jokainen testit läpäisevä githubiin pushattu versio deployataan automaattisesti [herokuun](https://www.heroku.com/)
+Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä tulee toteuttaa [continuous deployment pipeline](http://martinfowler.com/bliki/DeploymentPipeline.html), jonka avulla jokainen testit läpäisevä githubiin pushattu versio deployataan automaattisesti [herokuun](https://www.heroku.com/)
 
-Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Pelkkä automatisoitu yksikkötestaaminen ei riitä, ohjelmaa tulee testata myös selaimen tasolla. Huom! Ohjeita selaimen tasolla testaamiseen löytyy [täältä](https://www.learnhowtoprogram.com/lessons/integration-testing-with-fluentlenium-tuesday-homework), katso myös [tämä](https://groups.google.com/forum/#!topic/sparkjava/FO80wrFZoCQ). Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
+Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Pelkkä automatisoitu yksikkötestaaminen ei riitä, ohjelmaa tulee testata myös selaimen tasolla. Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
 
 Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman repositorioon. 
 
 Tehtävä voi olla osin haastava, kysy apua jos juutut. Muista kuitenkin lukea ensin [http://sparkjava.com/](http://sparkjava.com/) documentation ja tutorial.
 
 **Vihjeitä:**
+* Ohjeita selaimen tasolla testaamiseen löytyy [täältä](https://www.learnhowtoprogram.com/lessons/integration-testing-with-fluentlenium-tuesday-homework), katso myös [tämä](https://groups.google.com/forum/#!topic/sparkjava/FO80wrFZoCQ).
 * Jos et tehnyt viikon 1 viimeistä tehtävää, voit ottaa Travis-konfiguraatioon mallia [tästä](https://github.com/hy-ohtu/UutisLukija).
+* 
 * heroku suorittaa projektiasi antamalla juurihakemistossa komennon <code>java -jar ./target/jartiedostonnimi.jar </code> sen jälkeen kun on generoitu jar komennolla <code>maven assembly:assembly</code>. Ennen deployasta herokuun kannattaa kokeilla että sama toimii lokaalisti!
 * suorita deployaaminen travisista maven-pluginin avulla suorittamalla onnistuneen tiestien suorituksen jälkeen komento <code>mvn heroku:deploy</code>
 * jotta travis pystyisi deployaamaan sovelluksesi herokuun, on sille määriteltävä _HEROKU_API_KEY_ komentoriviparametrina, ks ohje komentoriviparametrin määrittelemiseen [täältä](http://docs.travis-ci.com/user/environment-variables/)
