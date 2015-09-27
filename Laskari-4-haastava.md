@@ -51,7 +51,7 @@ Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman re
 
 Tehtävä voi olla osin haastava, kysy apua jos juutut. Muista kuitenkin lukea ensin [http://sparkjava.com/](http://sparkjava.com/) documentation ja tutorial.
 
-Jos et tehnyt viikon 1 viimeistä tehtävää, voit ottaa Travis-konfiguraatioon mallia [tästä](https://github.com/UMTti/UutisLukija).
+Jos et tehnyt viikon 1 viimeistä tehtävää, voit ottaa Travis-konfiguraatioon mallia [tästä](https://github.com/hy-ohtu/UutisLukija).
 
 ## tehtävien kirjaaminen palautetuksi
 
