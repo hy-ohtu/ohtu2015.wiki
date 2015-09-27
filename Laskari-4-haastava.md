@@ -13,8 +13,7 @@ Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja 
 * palaa jälleen masteriin
 * palauta stashatyt muutokset komennolla <code>git stash apply</code>
   * varmista että muutokset palasivat
-  * kuten huomaat, staging-alueelle jo lisätty muutos ei palaa staging-alueelle, vaan joudut lisäämään sen uudelleen
-  * jos edellisessä komento olisi annettu muodossa <code>git stash apply --index</code>, olisi tilanne palautunut täysin ennalleen
+  * jos staging-alueelle jo lisätty muutos ei palaa staging-alueelle, lisää se sinne uudelleen
 
 ## 2. git: vahingossa tuhotun tiedoston palautus
 
