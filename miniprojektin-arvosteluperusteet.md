@@ -26,3 +26,34 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja CI-palvelimelle tulee
 * työtä tehty tasaisesti
   * kaikki ei saa olla yhtenä päivänä tehty
 
+
+## Sprintin 2 arvosteluperusteet:
+
+### 3p
+* kattava testaus yksikkö- ja storytasolla
+* product backlog asiallisessa kunnossa
+  * sisältää user storyt priorisoituna
+  * estimointia ei vaadita
+* sprint backlog asiallisessa kunnossa
+  * sisältää valittujen storyen toteuttamiseen edellytettävät taskit
+  * taskien jäljelläolevaa työtä on arvioitu lähes päivittäin
+* sprintin burndown olemassa 
+* CI
+  * ohjelma deployattuna (jarrin tekemiseen ohjeet viikon 5 tehtävässä 3)	
+  * joko jar jenkinsissä, jota asiakas voi testata omalla koneella tai web
+* työtä on tehty tasaisesti
+* saadaan tehtyä bibtex, joka toimii latexin kanssa yhteen projektisivun esimerkillä
+formaatit article, book, inproceedings tuettuina
+
+### 2p
+
+* jos yksikin edellisistä ei ole toteutettu KUNNOLLA on maksimi 2p
+
+###1p
+
+* jos kaksi edellisistä ei ole toteutettu KUNNOLLA on maksimi 1p
+
+### 0p
+
+* jos neljä kohtaa feilaa, pisteitä 0
+
