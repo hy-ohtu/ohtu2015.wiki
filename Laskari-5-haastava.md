@@ -268,13 +268,15 @@ melkki$ mvn code:todo -Dtodo.rows=2
 
 [Gradle](http://gradle.org/) on mavenia uudempi, erityisesti Android-maailmassa suosittu projektinhallinta/buildi-järjestelmä. 
 
-Tutustu gradleen ja muuta [Ohtuvarastosta](https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip) gradle.muotoon. 
+Tutustu gradleen ja muuta [Ohtuvarastosta](https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip) gradle-muotoon. 
 
-Selvitä mitä kaikkia gradle-taskeja java-projeilla on. Tee ainakin seuraavat:
+Selvitä mitä kaikkia gradle-taskeja java-pluginilla on. 
+
+Kokeile ainakin seuraavia:
 * käännä projekti
-* ajaa testit
+* aja testit
 * riko joku testi ja katso miten gradle raportoi tilanteen
-* luoda projektista jar, jonka voi suorittaa komentoriviltä
+* luod projektista jar, jonka voi suorittaa komentoriviltä
 
 Jos olet NetBeansin käyttäjä, asenna NB:hen gradle-plugin.
 
@@ -286,7 +288,8 @@ Tee viime viikon webissä toimivasta uutislukijasta gradlella buildattava versio
 melkki$ java -jar spark_gradle-all.jar
 </pre>
 
-Jos et tehnyt tehtävää, voit ottaa pohjaksesi [esimerkkivastauksen](http://) 
+Jos et tehnyt tehtävää, voit ottaa pohjaksesi [esimerkkivastauksen](https://github.com/mluukkai/sparc_test)
+ 
 ## 6. git: commitin muutosten kumoaminen, branchin "siirtäminen" 
 
 _normaalin träkin tehtävä_
