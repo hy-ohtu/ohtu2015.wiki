@@ -44,11 +44,30 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
 
 ## Työn eteneminen
 
-## viikko 4
+## sprintti 1
 
 * ryhmä muodostuu/muodostetaan
 * Jos valitsette Swingin teknologiaksi, katsokaa http://joel-costigliola.github.io/assertj/ 
 * sprintin [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#ensimm%C3%A4isen-sprintin-arvosteluperusteet)
+
+
+h3. sprintti 2
+
+* ryhmät tapaavat asiakkaan (ma, ke ja to)
+ * [tapaamisajat](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-asiakastapaamiset)
+* asiakaspalaverin pohjalta ryhmä ajantasaistaa product backlogin ja sopii asiakkaan kanssa toisen sprintin tavoitteesta
+* ryhmä suunnittelee toisen sprintin ja työskentelee sen tavoitteiden saavuttamiseksi
+
+* *asiakkaan toive sprinttiin 2:*
+ * toisen sprintin jälkeen tulee ohjelman kyetä tuottamaan bibtex-tiedosto, joka toimii yhteen osoitteessa
+       [https://github.com/mluukkai/ohtu2013/blob/master/ohtu-bibtex.zip?raw=true](https://github.com/mluukkai/ohtu2013/blob/master/ohtu-bibtex.zip?raw=true) olevan latex-dokumentin kanssa
+ * dokumentti "käännetään" suorittamalla komennot <code>pdflatex paper; bibtex paper; pdflatex paper; pdflatex paper</code>
+ * tämän jälkeen tiedostossa __paper.pdf__ tulisi kaikkien lähdeviitteiden toimia, eli tiedostosta ei saa löytyä yhtään [?]:tä
+** viitteiden merkkijonotunnisteiden (eli bibtex-itemin ylimmän rivin merkkijonon, mihin artikkelin tekstissä viitataan \cite:llä) ei tarvitse olla samat kuin artikkelissa käyteytyt, niiden tulee mielellään olla käyttelijän vapaasti määrittelemät tai oletusarvoisesti muodostetut
+ * luodun bibitex-tiedoston nimen tulee olla valittavissa (esimerkkiprojektissa nimen tulee olla __sigproc.bib__, aina ei kuitenkaan ole näin)
+ * huom: saatat joutua asentamaan fonttipaketin texlive-fonts-recommended, debianpohjaisissa linuxeissa (mm ubuntu) komennolla sudo apt-get install texlive-fonts-recommended
+
+* "Sprintin 2 arvosteluperusteet":
 
 ## Työn arvostelu
 
