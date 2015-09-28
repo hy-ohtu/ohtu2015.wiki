@@ -53,7 +53,7 @@ Tehtävä voi olla osin haastava, kysy apua jos juutut. Muista kuitenkin lukea e
 
 **Rastien määrä**
 * Kaikki toimii, testit olemassa ja raportit coverallsissa 8 rastia
-* ei coverallsia -2 rastia
+* ei coverallsia -1 rasti
 * ei testejä -2 rastia
 * alhainen testikattavuus -1 rasti
 * travis ei toimi -3 rastia
