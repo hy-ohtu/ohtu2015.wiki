@@ -51,7 +51,7 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
 * sprintin [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#ensimm%C3%A4isen-sprintin-arvosteluperusteet)
 
 
-h3. sprintti 2
+## sprintti 2
 
 * ryhmät tapaavat asiakkaan (ma, ke ja to)
  * [tapaamisajat](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-asiakastapaamiset)
