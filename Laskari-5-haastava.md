@@ -355,3 +355,17 @@ Lopputuloksena pitäisi siis olla lineaarinen historia ja master sekä haara sam
 Poista branch haara. Etsi googlaamalla komento jolla saat tuhottua branchin.
 
 Tämä oli kurssin viimeinen git-tehtävä. Muista pitää git-rutiiniasi yllä päivittäin/viikoittain. Jos olet tehnyt kurssin kaikki git-tehtävät, tulet saamaan kurssisuorituksen myös Versionhallinta-kurssista (1 op). Jos git-tehtäviä on jäänyt tekemättä, ota yhteyttä välittömästi jos haluat saada Ohtun lisäksi myös Versionhallintaopintopisteen.
+
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats-s2015.herokuapp.com/courses/1) 
+  * huom: tehtävien palautuksen deadline on ma 5.10. klo 23.59
+
+palaute tehtävistä:
+
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko5
+* tee viime viikon tehtävän tapaan pull-request
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
+  * huom: jos teet tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
