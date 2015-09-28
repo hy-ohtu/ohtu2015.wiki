@@ -37,7 +37,7 @@ Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja 
 * xxx on palannut!
 * HUOM: koko id:tä ei komennossa tarvitse antaa, riittää antaa alusta niin monta merkkiä, että niiden perusteella id voidaan päätellä yksikäsitteisesti repositoriosi historiassa
 
-##3-10 (8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
+##3-10 (3-8 pistettä) Webissä toimiva uutislukija ja Continuous deployment pipeline
 
 Tehtävänä on toteuttaa [Spark-sovelluskehysen](http://sparkjava.com/) avulla [uutislukijasta](https://github.com/hy-ohtu/UutisLukija) webissä toimiva versio. Ohjelma voi näyttää esimerkiksi seuraavalta https://spark-testi.herokuapp.com/
 
@@ -50,6 +50,13 @@ Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään 
 Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman repositorioon. 
 
 Tehtävä voi olla osin haastava, kysy apua jos juutut. Muista kuitenkin lukea ensin [http://sparkjava.com/](http://sparkjava.com/) documentation ja tutorial.
+
+**Rastien määrä**
+* Kaikki toimii, testit olemassa ja raportit coverallsissa 8 rastia
+* ei coverallsia -2 rastia
+* ei testejä -2 rastia
+* alhainen testikattavuus -1 rasti
+* travis ei toimi -3 rastia
 
 **Vihjeitä:**
 * Ohjeita selaimen tasolla testaamiseen löytyy [täältä](https://www.learnhowtoprogram.com/lessons/integration-testing-with-fluentlenium-tuesday-homework), katso myös [tämä](https://groups.google.com/forum/#!topic/sparkjava/FO80wrFZoCQ).
