@@ -67,7 +67,7 @@ h3. sprintti 2
  * luodun bibitex-tiedoston nimen tulee olla valittavissa (esimerkkiprojektissa nimen tulee olla __sigproc.bib__, aina ei kuitenkaan ole näin)
  * huom: saatat joutua asentamaan fonttipaketin texlive-fonts-recommended, debianpohjaisissa linuxeissa (mm ubuntu) komennolla sudo apt-get install texlive-fonts-recommended
 
-* "Sprintin 2 arvosteluperusteet":
+* [Sprintin 2 arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#sprintin-2-arvosteluperusteet)
 
 ## Työn arvostelu
 
