@@ -337,7 +337,7 @@ public class Main {
             studentNr = args[0];
         }
 
-        String url = "http://ohtustats-2015.herokuapp.com/students/"+studentNr+"/submissions";
+        String url = "http://ohtustats-s2015.herokuapp.com/students/"+studentNr+"/submissions";
 
         HttpClient client = new HttpClient();
         GetMethod method = new GetMethod(url);
