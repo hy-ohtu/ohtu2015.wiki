@@ -268,7 +268,7 @@ melkki$ mvn code:todo -Dtodo.rows=2
 
 [Gradle](http://gradle.org/) on mavenia uudempi, erityisesti Android-maailmassa suosittu projektinhallinta/buildi-järjestelmä. 
 
-Tutustu gradleen ja muuta [Ohtuvarastosta](https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip) gradle-muotoon. 
+Tutustu gradleen ja muuta [Ohtuvarasto](https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip) gradle-muotoon. 
 
 Selvitä mitä kaikkia gradle-taskeja java-pluginilla on. 
 
