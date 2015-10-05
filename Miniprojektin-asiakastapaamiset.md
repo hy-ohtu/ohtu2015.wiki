@@ -2,7 +2,7 @@
 
 - Toinen asiakastapaaminen 28.9. - 2.10. 
 - Kolmas asiakastapaaminen 5.10. - 9.10. 
-- Loppudemo xxx kello yy - zz salissa TBA
+- Loppudemo 22.10 kello 12 - 14 salissa B222
 
 
 Jos mikään allaolevista ajoista ei sovi koko ryhmällenne, ottakaa yhteyttä assariin. 
