@@ -69,6 +69,15 @@ Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista.
 
 * [Sprintin 2 arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#sprintin-2-arvosteluperusteet)
 
+## sprintti 3
+
+* ryhmät tapaavat asiakkaan (ma, ke ja to)
+* sprintin 3 [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#sprintin-3-arvosteluperusteet)
+
+## loppudemo
+
+Torstaina 22.10, 12=14 luokka B222
+
 ## Työn arvostelu
 
 * miniprojektista saa maksimissaan 10 kurssipistettä (muut laskarit 10 pistettä ja koe 20 pistettä)
