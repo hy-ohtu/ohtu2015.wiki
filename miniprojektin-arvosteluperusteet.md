@@ -57,3 +57,39 @@ formaatit article, book, inproceedings tuettuina
 
 * jos neljä kohtaa feilaa, pisteitä 0
 
+## Sprintin 3 arvosteluperusteet
+
+### prosessin noudattaminen 1p
+
+* samat vaatimukset kuin edellisillä viikoilla
+
+### testaus 1p
+
+* kattavahkot yksikkötestit ja
+* storytason testit (esim EasyB:llä)
+
+### koodin sisäinen laatu 1p
+
+* koodin sisäisellä laadulla tarkoitetaan luennolla 8 määriteltyjä laatuattribuutteja
+
+### henkilökohtainen suoriutuminen -1, 0, 1p (poikkeustapauksissa -2 tai 2p mahdollinen)
+
+* henkilökohtaisen pisteen saa jos on parhaan kykynsä mukaan edistänyt ryhmän toimintaa
+  * tehnyt koko projektin ajan korkealla laadulla ne asiat mihin on lupautunut
+  * pysynyt aina aikatauluissa
+  * ylläpitänyt hyvää henkeä ja pyrkinyt ratkaisemaan konflikteja ja ongelmia
+* henkilökohtaiset pisteet perustuvat vertaisarvioon
+  * jokainen arvioi jokaisen (myös itsensä) skaalalla 0-5
+  * arviointi tapahtuu [täällä](http://ohtustats-s2015.herokuapp.com/peer_reviews/new)
+* henkilökohtaisen pisteen edellytys on siis tasaisesti ja luotettavasti koko projektin ajan jatkunut työskentely
+  * sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä
+
+### Edellisten lisäksi ryhmä laatii projektin kulusta pienen raportin (noin 2 sivua)
+
+*  kerrataan jokaisen sprintin aikana kohdatut ongelmat (prosessiin-, projektityöskentelyyn- ja teknisiin asioihin liittyvät)
+* mikä sujui projektissa hyvin, mitä pitäisi parantaa seuraavaa kertaa varten
+* mitä asioita opitte, mitä asioita olisitte halunneet oppia, mikä tuntui turhalta
+* jos raportti puuttuu: -2p
+* raportti palautetaan lisäämällä raporttiin linkki projektin Githubin Readme:hen
+* raportista tulee ilmetä jokaisen projektiin osallistuneen nimi
+* **raportin deadline 21.10. klo 23.59**
