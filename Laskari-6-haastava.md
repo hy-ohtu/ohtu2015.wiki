@@ -1,1 +1,0 @@
-laskari 6 
