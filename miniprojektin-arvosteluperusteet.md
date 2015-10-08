@@ -1,3 +1,7 @@
+## Miniprojektin suorittaminen hyväksytysti
+
+Edellytyksenä aktiivinen työskentely jokaisessa sprintissä 
+
 ## Ensimmäisen sprintin arvosteluperusteet:
 
 Projekti tulee olla rekisteröity osoitteeseen [http://ohtustats-s2015.herokuapp.com/miniprojects](http://ohtustats-2015.herokuapp.com/miniprojects)
