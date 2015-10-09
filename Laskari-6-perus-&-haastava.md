@@ -179,7 +179,7 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
 
 ## 5. Kyselykieli NHLStatistics-ohjelmaan
 
-Repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/QueryLanguage__ löytyy jälleen yksi versio tutusta NHL-tilastoja lukevasta ohjelmasta.
+Repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/QueryLanguage1__ löytyy jälleen yksi versio tutusta NHL-tilastoja lukevasta ohjelmasta.
 
 Tällä kertaa olemme kiinnostuneita tekemään hieman monimutkaisempia "kyselyjä" pelaajatietoihin, esim. __listaa kaikki joukkueen PHI pelaajat joilla on vähintään 5 maalia ja vähintään 10 syöttöä__.
 
