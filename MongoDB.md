@@ -1,6 +1,6 @@
 Varaa itsellesi kanta seuraavasta:
 
-käyttäjä|kanta|mongodburl
+käyttäjä|mongodburl
 -----|:---
 mluukkai|mongodb://ohtu:ohtu@ds027519.mongolab.com:27519/kanta1
 yourname|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta2
