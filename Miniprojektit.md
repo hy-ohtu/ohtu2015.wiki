@@ -1,10 +1,12 @@
 ##Ajankohtaista
 
 * Loppudemo torstaina 22.10, 12-14 luokka B222
+* [miniprojektin vertaispalautteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#henkil%C3%B6kohtainen-suoriutuminen--1-0-1p-poikkeustapauksissa--2-tai-2p-mahdollinen)
+* [loppuraportti](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua) 
 * [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet)
 * [rekisteröityminen](https://ohtustats-s2015.herokuapp.com/miniprojects) 
 * [aihekuvaus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-speksi)
-* [toisen ja kolmannen asiakastapaamisen ajanvaraus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-asiakastapaamiset)
+
 
 ##Johdanto
 
