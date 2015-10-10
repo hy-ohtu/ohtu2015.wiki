@@ -17,6 +17,6 @@ _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta12
 
 ## kanta testeille
 
-Käytetään testaukseen kaikille yhteistä kantaa, jonka mongolaburl on 
+Käytetään testaukseen kaikille yhteistä kantaa, jonka mongodburl on 
   mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/tests
 
