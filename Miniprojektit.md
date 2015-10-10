@@ -1,6 +1,6 @@
 ##Ajankohtaista
 
-* Loppudemo torstaina 22.10, 12=14 luokka B222
+* Loppudemo torstaina 22.10, 12-14 luokka B222
 * [arvosteluperusteet](https://github.com/hy-ohtu/ohtu2015/wiki/miniprojektin-arvosteluperusteet)
 * [rekisteröityminen](https://ohtustats-s2015.herokuapp.com/miniprojects) 
 * [aihekuvaus](https://github.com/hy-ohtu/ohtu2015/wiki/Miniprojektin-speksi)
