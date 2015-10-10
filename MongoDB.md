@@ -14,9 +14,10 @@ _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta9
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta10
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta11
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta12
+_yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta13
+_yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta14
 
 ## kanta testeille
 
 Käytetään testaukseen kaikille yhteistä kantaa, jonka mongodburl on 
   mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/tests
-
