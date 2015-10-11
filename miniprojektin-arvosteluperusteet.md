@@ -63,7 +63,7 @@ formaatit article, book, inproceedings tuettuina
 
 ## Sprintin 3 arvosteluperusteet
 
-#Ohjeita demon pitämiseen [tällä sivulla](https://github.com/hy-ohtu/ohtu2015/wiki/Loppukurssin-aikatauluinfo)
+#[Ohjeita demon pitämiseen](https://github.com/hy-ohtu/ohtu2015/wiki/Loppukurssin-aikatauluinfo)
 ### prosessin noudattaminen 1p
 
 * samat vaatimukset kuin edellisillä viikoilla
