@@ -217,6 +217,12 @@ for (String collectionName : database.listCollectionNames()) {
 
 Koodi edellyttää että projektilla on riippuvuutena [MongoDB Java-driver](http://docs.mongodb.org/ecosystem/drivers/java/).
 
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-s2015.herokuapp.com) 
+  * huom: tehtävien palautuksen deadline on to 22.10 klo 11:59
 
 ## kurssipalaute
 
