@@ -1,4 +1,4 @@
-## Tehtävät 1-5 REST-api ja mikropalveluarkitehtuuri
+## Tehtävät 1-5 REST-api ja mikropalveluarkitehtuuri, deadline to 22.10 klo 11:59
 
 <em>Tehtävässä on osat 0-7. Osa 0 ei vielä oikeuta laskarirastiin, osat 1-7 vastaavat rasteja 1-7. Viikon maksimi on 5 tehtävää. Ylimääräisellä 2:lla kohdalla voi kompensoida aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 7 tehtävää tai enemmän kuin 5</b> </em> 
 
