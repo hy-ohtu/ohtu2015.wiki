@@ -1,6 +1,6 @@
 ## Tehtävät 1-5 REST-api ja mikropalveluarkitehtuuri, deadline to 22.10 klo 11:59
 
-<em>Tehtävässä on osat 0-7. Osa 0 ei vielä oikeuta laskarirastiin, osat 1-7 vastaavat rasteja 1-7. Viikon maksimi on 5 tehtävää. Ylimääräisellä 2:lla kohdalla voi kompensoida aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 7 tehtävää tai enemmän kuin 5</b> </em> 
+<em>Tehtävässä on osat 1-7. Viikon maksimi on 5 tehtävää. Ylimääräisellä 2:lla kohdalla voi kompensoida aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 8 tehtävää tai enemmän kuin 5</b> </em> 
 
 Yksi viime aikoijen hypetermeistä ohjelmistokehityksessä on ollut _microservices_ eli suomeksi mikropalvelut. Wikipedian [määritelmä](https://en.wikipedia.org/wiki/Microservices):
 > In computing, microservices is a software architecture style in which complex applications are composed of small, independent processes communicating with each other using language-agnostic APIs. These services are small, highly decoupled and focus on doing a small task, facilitating a modular approach to system-building.
@@ -88,11 +88,11 @@ Ohjelma kommunikoi Person-palvelun kanssa käyttäen [Apache HTTPClientin](https
 
 Huomaa, että projektin juuressa on jälleen ohjelman suoritusta helpottava skripti.
 
-### osa 2: kirjaston eriytys
+### osa 3: kirjaston eriytys
 
 Molemmissa projekteissa, ApiClient ja PersonService on copypastettuna suuri määrä samoja luokkia. **Eriytä yhteiset luokat projektiiksi** nimeltään esim. _DomainLib_ jonka liität ApiClientin ja PersonServicen riippuvuudeksi.
 
-### osa 3: Product-palvelu
+### osa 4: Product-palvelu
 
 Ohjelmistomme on osa verkkokauppaa (Amazon on kuuluisa ja varhainen esimerkki [mikroarkkitehtuurin soveltamisesta](http://queue.acm.org/detail.cfm?id=1142065)). Tee nyt palvelu, joka vastaa myytävien tuotteiden listauksesta, anna palvelulle nimi ProductService. Palvelu toimii seuraavasti
 
@@ -122,7 +122,7 @@ Ohjelmistomme on osa verkkokauppaa (Amazon on kuuluisa ja varhainen esimerkki [m
 
 Laajenna ApiClientiä siten, että voit käyttä sen avulla uutta palvelua. Muista testauksen yhteydessä postman ja debugtulosteiden tekeminen konsoliin 
 
-### osa 4: cleaner code
+### osa 5: cleaner code
 
 Huomaat että erityisesti HTTP-pyyntöjä tekevässä koodissa on paljon toisteisuutta, ja sama toisteisuus on levinnyt useaan projektiin. Eriytä toisteisuus kirjastoon nimeltään esim. RestLib, jonka käyttö voi näyttää esim. seuraavalta:
 
@@ -150,7 +150,7 @@ Esimerkissä <code>Http</code> ja <code>ApiResponse</code> ovat siis omatekemiä
 
 Muuta clientiä ja Product-palvelua siten että ne käyttävät uutta kirjastoa.
 
-### osa 5: konfiguraatiopalvelu
+### osa 6: konfiguraatiopalvelu
 
 Palveluiden ja asiakkaan, tai kirjaston koodissa on kovakoodattuna urleja, palvelun oma porttinumero ja tietokantakonfiguraatioita. Toteuta erillinen palvelu, _ConfigurationService_, jota käyttäen kaikki muut ohjelman komponentit saavat kaikki konfiguraatiotietonsa. Konfuguraatiopalvelin palauttaa ohjelmiston konfiguraatiot jsonina esim. seuraavaan tapaan:
 
@@ -175,7 +175,7 @@ Edes konfugraatiopalvelimen osoitetta ei saa kovakoodata muihin komponentteihin,
 
 ## seuraavat 2 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
 
-### osa 6: Tokenin itsenäinen validointi 
+### osa 7: Tokenin itsenäinen validointi 
 
 Nyt jokainen pyyntö ProductServiceen, joka edellyttää tokenin käyttöä pyynnön autentikointiin saa aikaan sen, että ProductServicen on varmistettava tokenin voimassaolo PersonServiceltä. Jos sovelluksessa olevien palveluiden määrä kasvaisi suureksi, olisi se vaara, että tokenien validointi aiheuttaisi suorituskyvyn pullonkaulan. 
 
@@ -183,7 +183,7 @@ Muuta autentikoinnin toteutusta siten, jokaisen palvelun on itse mahdollista var
 
 Voit toteuttaa tokenin salaamisen esim. [Jasypt](http://www.jasypt.org/)-kirjaston, metodin <code>StandardPBEStringEncryptor</code> avulla. Älä kovakoodaa _salausavainta_ palveluiden koodiin vaan välitä se esim. ympäristömuuttujan avulla.
 
-### osa 7: testaus
+### osa 8: testaus
 
 Sovellukselle olisi kannattanut ehkä jo tehdä jonkinlaiset testit. Testejä voitaisiin tehdä monelle tasolle: yksikkötestejä luokille ja metodeille, HTTP API:n kautta suoritettavia testejä yksittäiselle palvelulle tai koko sovelluksen tasolla tapahtuvaa, asiakasohjelman toimintaa simuloivia, kaikkia palveluita käyttäviä testejä.
 
