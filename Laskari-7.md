@@ -18,7 +18,7 @@ Hieman yksinkertaistaen, kun mennään normaalisti katsomaan web-sivun sisältö
 
 Myös POST-pyyntö kohdistuu tiettyyn url:iin. Pyynnön mukana lähtee viesti eli _body_, joka voi sisältää jollakin tavoin enkoodattua tietoa. Selain lähettää websivuilla olevien formien tiedot HTTP POST:illa. Lisää HTTP:n pyyntötyypeistä esim. osoitteessa [http://www.w3schools.com/tags/ref_httpmethods.asp](http://www.w3schools.com/tags/ref_httpmethods.asp) 
 
-### osa 0: warmup ja workflow
+### osa 1: warmup ja workflow
 
 Kloonaa Person-palvelun sisältämä repositorio [https://github.com/mluukkai/PersonService](https://github.com/mluukkai/PersonService) 
 
@@ -80,7 +80,7 @@ User-Agent = Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_5) AppleWebKit/537.36 (
 
 Pidä koko ajan myös silmällä mitä konsolissa tapahtuu. **HUOM** jos/kun teet muutoksia koodiin, palvelu täytyy uudelleenkäynnistää, jotta muutokset saadaan voimaan.
 
-### osa 1: client
+### osa 2: client
 
 Kloonaa repositoriossa [https://github.com/mluukkai/ApiClient](https://github.com/mluukkai/ApiClient) oleva Person-sovellusta käyttävä komentoriviohjelma itsellesi. Ohjelmassa on tällä hetkellä toiminnallisuus valmiina sisäänkirjautumiseen ja kaikkien käyttäjien listaamiseen. **Toteuta ohjelmaan uuden käyttäjän rekisteröinti.**
 
