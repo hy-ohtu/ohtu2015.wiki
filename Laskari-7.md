@@ -150,7 +150,7 @@ Esimerkissä <code>Http</code> ja <code>ApiResponse</code> ovat siis omatekemiä
 
 Muuta clientiä ja Product-palvelua siten että ne käyttävät uutta kirjastoa.
 
-## seuraavat 2 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
+## seuraavat 3 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
 
 ### osa 6: konfiguraatiopalvelu
 
