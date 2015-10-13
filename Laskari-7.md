@@ -1,6 +1,6 @@
 ## Tehtävät 1-5 REST-api ja mikropalveluarkitehtuuri, deadline to 22.10 klo 11:59
 
-<em>Tehtävässä on osat 1-7. Viikon maksimi on 5 tehtävää. Ylimääräisellä 2:lla kohdalla voi kompensoida aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 8 tehtävää tai enemmän kuin 5</b> </em> 
+<em>Tehtävässä on osat 1-7. Viikon maksimi on 5 tehtävää. Ylimääräisellä 3:lla kohdalla voi kompensoida aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 8 tehtävää tai enemmän kuin 5</b> </em> 
 
 Yksi viime aikoijen hypetermeistä ohjelmistokehityksessä on ollut _microservices_ eli suomeksi mikropalvelut. Wikipedian [määritelmä](https://en.wikipedia.org/wiki/Microservices):
 > In computing, microservices is a software architecture style in which complex applications are composed of small, independent processes communicating with each other using language-agnostic APIs. These services are small, highly decoupled and focus on doing a small task, facilitating a modular approach to system-building.
