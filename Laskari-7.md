@@ -150,6 +150,8 @@ Esimerkissä <code>Http</code> ja <code>ApiResponse</code> ovat siis omatekemiä
 
 Muuta clientiä ja Product-palvelua siten että ne käyttävät uutta kirjastoa.
 
+## seuraavat 2 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
+
 ### osa 6: konfiguraatiopalvelu
 
 Palveluiden ja asiakkaan, tai kirjaston koodissa on kovakoodattuna urleja, palvelun oma porttinumero ja tietokantakonfiguraatioita. Toteuta erillinen palvelu, _ConfigurationService_, jota käyttäen kaikki muut ohjelman komponentit saavat kaikki konfiguraatiotietonsa. Konfuguraatiopalvelin palauttaa ohjelmiston konfiguraatiot jsonina esim. seuraavaan tapaan:
@@ -173,7 +175,6 @@ Voit kovakoodata konfiguraatiot ConfigurationServiceen, tai lukea ne esim. tiedo
 
 Edes konfugraatiopalvelimen osoitetta ei saa kovakoodata muihin komponentteihin, vaan ne saavat osoitteen _ympäristömuuttujan_ ([environment variable](https://en.wikipedia.org/wiki/Environment_variable)) kautta.
 
-## seuraavat 2 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
 
 ### osa 7: Tokenin itsenäinen validointi 
 
