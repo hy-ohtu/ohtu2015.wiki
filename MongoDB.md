@@ -5,7 +5,7 @@ käyttäjä|mongodburl
 mluukkai|mongodb://ohtu:ohtu@ds027519.mongolab.com:27519/kanta1
 pihla|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta2
 Kasi|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta3
-_yourname_|mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/kanta4
+Lari|mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/kanta4
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta5
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta6
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta7
