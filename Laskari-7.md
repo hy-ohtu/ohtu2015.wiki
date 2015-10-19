@@ -1,6 +1,6 @@
 ## Tehtävät 1-5 REST-api ja mikropalveluarkkitehtuuri, deadline to 22.10 klo 11:59
 
-<em>Tehtävässä on osat 1-7. Viikon maksimi on 5 tehtävää. Ylimääräisellä 3:lla kohdalla voi kompensoida peruslaskareiden tekijänä aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 8 tehtävää tai enemmän kuin 5</b> </em> 
+<em>Tehtävässä on osat 1-7. Viikon maksimi on 5 tehtävää + kurssipalautteesta 1 piste eli yhteensä 6. Ylimääräisellä 3:lla kohdalla voi kompensoida peruslaskareiden tekijänä aikaisempien viikkojen tekemättäjääneitä tehtäviä. Jos tavoittelet haastavien tehtävien ekstranoppaa, lasketaan mukaan kaikki tämän viikon tehtävistä. Haastavien tehtävien tekijä, <b>lisää palautussubmission kommenttiin jos teit kaikki 8 + 1 tehtävää tai enemmän kuin 6 pisteen arvosta</b> </em> 
 
 Yksi viime aikoijen hypetermeistä ohjelmistokehityksessä on ollut _microservices_ eli suomeksi mikropalvelut. Wikipedian [määritelmä](https://en.wikipedia.org/wiki/Microservices):
 > In computing, microservices is a software architecture style in which complex applications are composed of small, independent processes communicating with each other using language-agnostic APIs. These services are small, highly decoupled and focus on doing a small task, facilitating a modular approach to system-building.
@@ -225,6 +225,6 @@ tehtävien kirjaus:
 * Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-s2015.herokuapp.com) 
   * huom: tehtävien palautuksen deadline on to 22.10 klo 11:59
 
-## kurssipalaute
+## kurssipalaute 1 tehtäväpiste!
 
 On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
