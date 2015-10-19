@@ -15,7 +15,7 @@ _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta10
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta11
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta12
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta13
-_yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta14
+TeeMUM|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta14
 _yourname_|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta1
 _yourname_|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta2
 _yourname_|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta3
