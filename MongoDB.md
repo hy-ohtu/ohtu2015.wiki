@@ -9,7 +9,7 @@ Lari|mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/kanta4
 avrj|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta5
 moversti|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta6
 maerus|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta7
-_yourname_|mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/kanta8
+baobab|mongodb://ohtu:ohtu@ds035664.mongolab.com:35664/kanta8
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta9
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta10
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta11
