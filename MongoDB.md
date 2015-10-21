@@ -17,7 +17,7 @@ uedi |mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta12
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta13
 TeeMUM|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta14
 markk|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta1
-_yourname_|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta2
+jackrl|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta2
 _yourname_|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta3
 _yourname_|mongodb://ohtu:ohtu@ds035674.mongolab.com:35674/kanta4
 _yourname_|mongodb://ohtu:ohtu@ds035844.mongolab.com:35844/kanta5
