@@ -26,7 +26,7 @@ _yourname_|mongodb://ohtu:ohtu@ds047742.mongolab.com:47742/kanta7
 _yourname_|mongodb://ohtu:ohtu@ds047742.mongolab.com:47742/kanta8
 jackrl|mongodb://ohtu:ohtu@ds031107.mongolab.com:31107/kanta9
 _yourname_|mongodb://ohtu:ohtu@ds039850.mongolab.com:39850/kanta10
-_yourname_|mongodb://ohtu:ohtu@ds041651.mongolab.com:41651/kanta11
+hexvaara|mongodb://ohtu:ohtu@ds041651.mongolab.com:41651/kanta11
 _yourname_|mongodb://ohtu:ohtu@ds039850.mongolab.com:39850/kanta12
 _yourname_|mongodb://ohtu:ohtu@ds039850.mongolab.com:39850/kanta13
 
